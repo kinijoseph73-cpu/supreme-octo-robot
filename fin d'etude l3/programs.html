@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Programmes</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="programs">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Module programmes</div>
+          <h1 class="page-title">Performance par programme</h1>
+          <p class="page-subtitle">Analyse des filieres, taux de reussite, charge et signaux faibles par programme.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="badge">8 programmes</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Comparaison</div>
+            <h3 class="card-title">Reussite par programme</h3>
+            <div class="chart-wrap"><canvas id="chart-program-success"></canvas></div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Vigilance</div>
+            <h3 class="card-title">Score de risque par programme</h3>
+            <div class="chart-wrap"><canvas id="chart-program-risk"></canvas></div>
+          </article>
+        </section>
+
+        <section>
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Pilotage</div>
+              <h2 class="section-title">Vue globale des programmes</h2>
+            </div>
+          </div>
+          <div class="table-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Programme</th>
+                  <th>Departement</th>
+                  <th>Etudiants</th>
+                  <th>Reussite</th>
+                  <th>Assiduite</th>
+                  <th>Risque</th>
+                  <th>Detail</th>
+                </tr>
+              </thead>
+              <tbody id="programs-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

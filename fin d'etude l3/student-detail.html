@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Profil Etudiant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="student-detail">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Profil etudiant</div>
+          <h1 class="page-title" id="student-name">Fiche detaillee</h1>
+          <p class="page-subtitle">Notes, absences, historique d'engagement et recommandations d'accompagnement.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <a class="button button-secondary" href="./students.html">Retour liste</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="detail-grid">
+          <article class="card">
+            <div class="section-kicker">Identite</div>
+            <h3 class="card-title">Synthese du dossier</h3>
+            <div id="student-summary" class="detail-stack"></div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Evolution</div>
+            <h3 class="card-title">Historique performance / assiduite</h3>
+            <div class="chart-wrap"><canvas id="chart-student-history"></canvas></div>
+          </article>
+        </section>
+
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Notes</div>
+            <h3 class="card-title">Modules critiques</h3>
+            <div class="table-card embedded">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Module</th>
+                    <th>Note</th>
+                    <th>Statut</th>
+                  </tr>
+                </thead>
+                <tbody id="student-modules"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Actions</div>
+            <h3 class="card-title">Recommandations immediates</h3>
+            <div id="student-actions" class="stack-list compact"></div>
+          </article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

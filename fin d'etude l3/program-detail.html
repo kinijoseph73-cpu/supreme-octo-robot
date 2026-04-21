@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Detail Programme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="program-detail">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Detail programme</div>
+          <h1 class="page-title" id="program-name">Programme</h1>
+          <p class="page-subtitle">Evolution, etudiants associes et matieres critiques a surveiller.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <a class="button button-secondary" href="./programs.html">Retour programmes</a>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="detail-grid">
+          <article class="card">
+            <div class="section-kicker">Synthese</div>
+            <h3 class="card-title">Indicateurs cles</h3>
+            <div id="program-summary" class="detail-stack"></div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Evolution</div>
+            <h3 class="card-title">Performance sur 4 semestres</h3>
+            <div class="chart-wrap"><canvas id="chart-program-history"></canvas></div>
+          </article>
+        </section>
+
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Etudiants</div>
+            <h3 class="card-title">Cohorte prioritaire</h3>
+            <div class="table-card embedded">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Etudiant</th>
+                    <th>Niveau</th>
+                    <th>Moyenne</th>
+                    <th>Risque</th>
+                  </tr>
+                </thead>
+                <tbody id="program-students"></tbody>
+              </table>
+            </div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Matieres critiques</div>
+            <h3 class="card-title">Points de vigilance</h3>
+            <div id="program-courses" class="stack-list compact"></div>
+          </article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

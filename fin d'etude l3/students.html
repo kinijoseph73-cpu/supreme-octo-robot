@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Module Etudiants</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="students">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Module etudiants</div>
+          <h1 class="page-title">Liste et suivi des cohortes</h1>
+          <p class="page-subtitle">Recherche, segmentation, consultation detaillee et passage rapide vers les actions metier.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="badge">Role dynamique</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section>
+          <div class="kpi-grid" id="students-kpis"></div>
+        </section>
+
+        <section class="grid-two">
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <div class="section-kicker">Cohortes</div>
+                <h3 class="card-title">Repartition par niveau</h3>
+              </div>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-levels"></canvas></div>
+          </article>
+          <article class="card">
+            <div class="card-head">
+              <div>
+                <div class="section-kicker">Engagement</div>
+                <h3 class="card-title">Assiduite moyenne par programme</h3>
+              </div>
+            </div>
+            <div class="chart-wrap"><canvas id="chart-attendance"></canvas></div>
+          </article>
+        </section>
+
+        <section>
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Recherche avancee</div>
+              <h2 class="section-title">Liste complete</h2>
+            </div>
+            <div class="inline-actions">
+              <input id="student-search" class="search-input" type="search" placeholder="Rechercher un etudiant, un programme, un niveau">
+              <a class="button button-secondary" href="./students-risk.html">Voir les alertes</a>
+            </div>
+          </div>
+          <div class="table-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Matricule</th>
+                  <th>Nom</th>
+                  <th>Programme</th>
+                  <th>Niveau</th>
+                  <th>Moyenne</th>
+                  <th>Assiduite</th>
+                  <th>Risque</th>
+                  <th>Profil</th>
+                </tr>
+              </thead>
+              <tbody id="students-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

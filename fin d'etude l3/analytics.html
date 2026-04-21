@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Analytics</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="analytics">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Business intelligence</div>
+          <h1 class="page-title">Analytics et insights</h1>
+          <p class="page-subtitle">Visualisations avancees, correlations, segmentations et exports orientes gouvernance.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="inline-actions">
+            <button class="button button-secondary" type="button">Export PDF</button>
+            <button class="button button-secondary" type="button">Export Excel</button>
+          </div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Prevision</div>
+            <h3 class="card-title">Projection de reussite</h3>
+            <div class="chart-wrap"><canvas id="chart-projection"></canvas></div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Engagement</div>
+            <h3 class="card-title">Utilisation LMS par heure</h3>
+            <div class="chart-wrap"><canvas id="chart-lms"></canvas></div>
+          </article>
+        </section>
+
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Correlation</div>
+            <h3 class="card-title">Assiduite vs moyenne</h3>
+            <div class="chart-wrap"><canvas id="chart-correlation"></canvas></div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Satisfaction</div>
+            <h3 class="card-title">Perception etudiante</h3>
+            <div class="chart-wrap"><canvas id="chart-satisfaction"></canvas></div>
+          </article>
+        </section>
+
+        <section>
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Lecture executive</div>
+              <h2 class="section-title">Ce que la direction doit retenir</h2>
+            </div>
+          </div>
+          <div class="insight-grid" id="analytics-insights"></div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

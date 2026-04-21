@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Administration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="admin">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Administration</div>
+          <h1 class="page-title">Utilisateurs, roles et gouvernance de donnees</h1>
+          <p class="page-subtitle">Gestion des acces, controle des permissions et suivi des sources consolidees.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="badge">Admin</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Acces</div>
+            <h3 class="card-title">Roles applicatifs</h3>
+            <div class="stack-list compact">
+              <div class="stack-item"><strong>Admin</strong><span>Gestion des utilisateurs, sources et parametres globaux.</span></div>
+              <div class="stack-item"><strong>Direction</strong><span>Lecture executive, exports et arbitrage strategique.</span></div>
+              <div class="stack-item"><strong>Staff</strong><span>Suivi des cohortes, etudiants a risque et rapports metier.</span></div>
+            </div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Data governance</div>
+            <h3 class="card-title">Etat des pipelines</h3>
+            <div class="stack-list compact" id="admin-pipelines"></div>
+          </article>
+        </section>
+
+        <section>
+          <div class="table-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Utilisateur</th>
+                  <th>Role</th>
+                  <th>Scope</th>
+                  <th>Derniere activite</th>
+                  <th>Statut</th>
+                </tr>
+              </thead>
+              <tbody id="admin-users"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>

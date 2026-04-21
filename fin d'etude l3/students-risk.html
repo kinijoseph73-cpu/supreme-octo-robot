@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ISPA | Etudiants a Risque</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/app.css">
+</head>
+<body data-page="students-risk">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar"></aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <div class="eyebrow">Intervention rapide</div>
+          <h1 class="page-title">Etudiants a risque</h1>
+          <p class="page-subtitle">Tri par gravite, alertes et actions rapides pour limiter le decrochage.</p>
+        </div>
+        <div class="topbar-right">
+          <div class="filter-bar" id="filter-bar"></div>
+          <div class="badge badge-risk">Priorite haute</div>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="grid-two">
+          <article class="card">
+            <div class="section-kicker">Risque global</div>
+            <h3 class="card-title">Distribution des profils critiques</h3>
+            <div class="chart-wrap"><canvas id="chart-risk-distribution"></canvas></div>
+          </article>
+          <article class="card">
+            <div class="section-kicker">Actions metier</div>
+            <h3 class="card-title">Playbook d'intervention</h3>
+            <div class="stack-list compact">
+              <div class="stack-item"><strong>Envoyer une alerte</strong><span>Notifier le responsable de filiere et le tutorat.</span></div>
+              <div class="stack-item"><strong>Generer un rapport</strong><span>Exporter le profil academique et l'historique des absences.</span></div>
+              <div class="stack-item"><strong>Planifier un entretien</strong><span>Creer un suivi avec le service pedagogique.</span></div>
+              <div class="stack-item"><strong>Revoir la charge</strong><span>Identifier les modules critiques et adapter le soutien.</span></div>
+            </div>
+          </article>
+        </section>
+
+        <section>
+          <div class="section-head">
+            <div>
+              <div class="section-kicker">Priorisation</div>
+              <h2 class="section-title">Liste des cas critiques</h2>
+            </div>
+          </div>
+          <div class="table-card">
+            <table>
+              <thead>
+                <tr>
+                  <th>Etudiant</th>
+                  <th>Programme</th>
+                  <th>Assiduite</th>
+                  <th>Moyenne</th>
+                  <th>LMS</th>
+                  <th>Risque</th>
+                  <th>Actions</th>
+                </tr>
+              </thead>
+              <tbody id="students-risk-table"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
